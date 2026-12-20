@@ -29,3 +29,4 @@ The `work-checker` and `practice-questions` self-tests fail on Windows. The work
 Learned: environment variables is live only in one terminal session, other environment terminal will not get history to other sessions.
 Hard, and how I got past it: we can got past it through cmd vs PowerShell syntax.
 Will learn next on my own: the Zod safeParse and async/await (14.4, 14.8)
+Test

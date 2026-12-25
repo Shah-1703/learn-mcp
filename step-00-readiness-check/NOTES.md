@@ -13,12 +13,12 @@ From my setup check on 2026-12-19:
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Pending (commit, tag and push next) | |
+| 1. Git and GitHub | Yes | |
 | 2. The terminal | Yes | |
 | 3. Reading TypeScript | Passed after studying the answers | Book lessons 14.4 and 14.8 |
 | 4. HTTP, JSON and APIs | Yes | |
 | 5. SQL basics | Yes | |
-| 6. Keeping secrets safe | Pending | |
+| 6. Keeping secrets safe | Yes, after a retry | |
 | 7. Working with Claude in a Claude project | Yes | |
 
 ## Note: bootcamp skill self-tests on Windows
@@ -29,4 +29,3 @@ The `work-checker` and `practice-questions` self-tests fail on Windows. The work
 Learned: environment variables is live only in one terminal session, other environment terminal will not get history to other sessions.
 Hard, and how I got past it: we can got past it through cmd vs PowerShell syntax.
 Will learn next on my own: the Zod safeParse and async/await (14.4, 14.8)
-Test
